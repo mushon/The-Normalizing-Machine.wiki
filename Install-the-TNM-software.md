@@ -1,8 +1,9 @@
 ## Windows
 
-###Prerequisites:
+###Hardware Prerequisites:
 
-
+1. **Computer**— PC
+2. **Sensor**— Kinect
 
 ###Installation:
 1. Install the [OpenNI sensor drivers](https://dl.dropboxusercontent.com/u/3685114/OpenNI_Nite_install/OpenNI-Windows-x86-2.2.msi)

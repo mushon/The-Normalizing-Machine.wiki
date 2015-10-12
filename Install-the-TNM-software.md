@@ -16,7 +16,7 @@ The only video appearing will be our test1.oni. It is required to start the data
 Record 4 sessions and then run the Data/records/replace4.py script. It will remove the test.oni from the results and would allow a fresh start.
 
 The script takes the first 4 recording and creates a valid dataset.json file. there should be no other files in the directory apart from 4 recordings (more recordings will be ignored)
-**WARNING**: this script overrides dataset.json, use carefully. anyways, it makes a backup in 'dataset.json.bak', if something went wrong...
+**WARNING**: this script overrides `dataset.json`, use carefully. anyways, it makes a backup in 'dataset.json.bak', if something went wrong...
 
 
 ###Change the path for record (optional):

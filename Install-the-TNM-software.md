@@ -22,17 +22,18 @@ We now need to calibrate it. Hit the ``g`` key to bring up the GUI. You should s
 
 Generally, try to move as little as possible, but if you need to play with calibration, this is how:
 
-*If you can't see your mouse you can disable fullscreen mode by clicking ``F`` (uppercase)
+* If you can't see your mouse you can disable fullscreen mode by clicking ``F`` (uppercase)
 
 The sliders describe the distance from of the screen from the sensor.
-The sensor is point (0,0,0) on the X,Y,Z axis, the distance is set in millimeters.
+The sensor is point (0,0,0) on the X,Y,Z axis.
+Note: The distance is set in **millimeters**.
 
-* **screenZ** - the projection wall's distance from the Sensor
+* **screenZ** - the projection wall's distance from the Sensor (This is negative, since the screen is behind the sensor)
 * **screenB** - the height of the projection's Bottom edge in comparison to the sensor
 * **screenT** - the height of the projection's Top edge in comparison to the sensor
 * **screenL** - the height of the projection's Left edge in comparison to the sensor
 * **screenR** - the height of the projection's Right edge in comparison to the sensor
-* **spotZ** - the distance of the user's spot from the sensor
+* **spot Z** - the distance of the user's spot from the sensor
 
 
 ###Start Populating new videos

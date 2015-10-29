@@ -9,7 +9,14 @@
 1. Install the [OpenNI sensor drivers](https://dl.dropboxusercontent.com/u/3685114/OpenNI_Nite_install/OpenNI-Windows-x86-2.2.msi)
 2. Connect the Kinect sensor and run NiViewer to make sure everything works as expected
 3. Download the [TNM_Ready Windows zip file](https://dl.dropboxusercontent.com/u/3685114/TNM_Release/TNM_Release.zip) and unzip it in a Windows environment.
-4. Run TNM4.exe
+4. Switch the projection screen orientation to portrait ([like this](http://smallbusiness.chron.com/change-screen-orientation-windows-53479.html))
+5. Run TNM4.exe
+
+###Calibrate the display
+The Kinect sensor should be pointed at the black wall opposite to the projection wall. Here's an example from the setup in Athens:
+![tnm_athens1](https://cloud.githubusercontent.com/assets/27123/10823790/fe3ed2de-7e65-11e5-8566-c6240a72223e.jpg)
+
+We now need to calibrate it. Hit the 'g' key to bring up the GUI.
 
 ###Start Populating new videos
 The only video appearing will be our test1.oni. It is required to start the database.

@@ -25,7 +25,7 @@ Generally, try to move as little as possible, but if you need to play with calib
 *If you can't see your mouse you can disable fullscreen mode by clicking ``F`` (uppercase)
 
 The sliders describe the distance from of the screen from the sensor.
-The sensor is point (0,0,0) on the X,Y,Z axis, the distance is set in milimeters.
+The sensor is point (0,0,0) on the X,Y,Z axis, the distance is set in millimeters.
 
 * **screenZ** - the projection wall's distance from the Sensor
 * **screenB** - the height of the projection's Bottom edge in comparison to the sensor

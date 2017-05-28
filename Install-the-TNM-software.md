@@ -15,9 +15,11 @@
 
 ### Calibrate the display
 The Kinect sensor should be pointed at the black wall opposite to the projection wall. Here's an example from the setup in Athens:
+
 ![tnm_athens1](https://cloud.githubusercontent.com/assets/27123/10823790/fe3ed2de-7e65-11e5-8566-c6240a72223e.jpg)
 
 We now need to calibrate it. Hit the ``g`` key to bring up the GUI. You should see something like that:
+
 ![gui](https://cloud.githubusercontent.com/assets/27123/10824060/66361810-7e67-11e5-994a-3f5dd52aa6a8.png)
 
 Generally, try to move as little as possible, but if you need to play with calibration, this is how:

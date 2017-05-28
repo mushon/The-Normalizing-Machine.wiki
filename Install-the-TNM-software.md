@@ -1,19 +1,19 @@
 ## Windows
 
-###Hardware Prerequisites:
+### Hardware Prerequisites:
 
 1. **Computer**— PC
 2. **Operating System**- Windows 7+
 3. **Sensor**— Kinect
 
-###Installation:
+### Installation:
 1. Install the [OpenNI sensor drivers](https://dl.dropboxusercontent.com/u/3685114/OpenNI_Nite_install/OpenNI-Windows-x86-2.2.msi)
 2. Connect the Kinect sensor and run NiViewer to make sure everything works as expected
 3. Download the [TNM_Ready Windows zip file](https://dl.dropboxusercontent.com/u/3685114/TNM_Release/TNM_Release.zip) and unzip it in a Windows environment.
 4. Switch the projection screen orientation to portrait ([like this](http://smallbusiness.chron.com/change-screen-orientation-windows-53479.html))
 5. Run TNM4.exe
 
-###Calibrate the display
+### Calibrate the display
 The Kinect sensor should be pointed at the black wall opposite to the projection wall. Here's an example from the setup in Athens:
 ![tnm_athens1](https://cloud.githubusercontent.com/assets/27123/10823790/fe3ed2de-7e65-11e5-8566-c6240a72223e.jpg)
 
@@ -36,7 +36,7 @@ Note: The distance is set in **millimeters**.
 * **spot Z** - the distance of the user's spot from the sensor
 
 
-###Start Populating new videos
+### Start Populating new videos
 The only video appearing will be our test1.oni. It is required to start the database.
 Record 4 sessions and then run the Data/records/replace4.py script. It will remove the test.oni from the results and would allow a fresh start.
 
@@ -44,7 +44,7 @@ The script takes the first 4 recording and creates a valid dataset.json file. th
 **WARNING**: this script overrides `dataset.json`, use carefully. anyways, it makes a backup in 'dataset.json.bak', if something went wrong...
 
 
-###Change the path for record (optional):
+### Change the path for record (optional):
 You can optionally save the records in a different directory (like a Dropbox dir) by:
 
 1. copy and paste the ``Data/records`` folder to wherever you want to put it

@@ -2,13 +2,16 @@
 
 ### Hardware Prerequisites:
 
-1. **Computer**— PC
-2. **Operating System**- Windows 7+
-3. **Sensor**— Kinect
+1. **Computer** - PC
+2. **Operating System** - Windows 7+
+3. **Sensor**:
+
+    * Primesense Sensor / Asus Xtion Pro
+    * Microsoft Kinect
 
 ### Installation:
 1. Install the [OpenNI sensor drivers](https://dl.dropboxusercontent.com/u/3685114/OpenNI_Nite_install/OpenNI-Windows-x86-2.2.msi)
-2. Connect the Kinect sensor and run NiViewer to make sure everything works as expected
+2. Connect the Kinect sensor and run `NiViewer.exe` to make sure everything works as expected (should see video and depth streams)
 3. Download the [TNM_Ready Windows zip file](https://dl.dropboxusercontent.com/u/3685114/TNM_Release/TNM_Release.zip) and unzip it in a Windows environment.
 4. Switch the projection screen orientation to portrait ([like this](http://smallbusiness.chron.com/change-screen-orientation-windows-53479.html))
 5. Run TNM4.exe

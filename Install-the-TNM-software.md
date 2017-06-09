@@ -59,7 +59,7 @@ You can optionally save the records in a different directory (like a Dropbox dir
 2. edit the ``Data/_recDir.json`` file and replace ``C:/path/`` with the path to your ``records`` folder
 3. rename ``_recDir.json`` to ``recDir.json``
 
+Alternatively you can also place the whole project's folder in Dropbox, that's probably simpler…
+
 #### Install TeamViewer
 For troubleshooting's sake, it's not a bad idea to be able to connect to the computer remotely. So Install [TeamViewer](http://teamviewer.com) and make sure you have the access code (and share it with us)
-
-Alternatively you can also place the whole project's folder in Dropbox, that's probably simpler…

@@ -41,6 +41,46 @@ Note: The distance is set in **millimeters**.
 * **screenR** - the distance of the projection's Right edge in comparison to the sensor
 * **spot Z** - the distance of the user's spot from the sensor
 
+### Additional GUI parameters
+
+-  **outsideScreenFactor** -
+    how far out the cursor needs to be to be invalid
+-  **spot.z** -
+    distance from sensor [mm]
+-  **spotRadius** -
+    (1st) radius of the spot for selection mode
+-  **spotRadiusHysteresis** -
+    hysteresis, need to be <radius+hysteresis> far to leave state
+-  **stepInThreshold** -
+    (2nd radius) to set state to GOTO_SPOT
+-  **stepInThresholdHysteresis** -
+    hysteresis, need to be <threshold + hysteresis> far for spot to leave state
+-  **idleThreshold** -
+    (3rd radius) to set state to step In
+-  **idleThresholdHysteresis** -
+    hysteresis, need to be <threshold + hysteresis> far for spot to leave state
+-  **selectionBufferWidth** -
+    width of center frame, where no video is selected
+-  **handShoulderDistance** -
+    minimum hand distance from shoulder to start selection
+-  **selectionTimeout** -
+    timeout to select video
+-  **postSelectionTimeout** -
+    timeout between rounds
+-  **recordingDuration** -
+    recording length
+-  **resultTimeout** -
+    duration of RESULT state
+-  **userMapAlpha** -
+    not used anymore. todo remove
+-  **textAlpha** -
+    not used anymore. todo remove
+-  **margin** -
+    frame border margin
+-  **textY** -
+    offset of text assets from center
+-  **lockCursorY** -
+    lock y-axis of cursor to center of screen
 
 ### Start Populating new videos
 The only video appearing will be our test1.oni. It is required to start the database.
